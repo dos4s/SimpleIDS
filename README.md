@@ -4,14 +4,15 @@
 
 Simple script which sets up what i consider the most simple, but not least effective, Intrusion Detection System. It configures a oneliner on a file, which is triggered on new shell sessions, in order to send instant alerts via telegram 
 
-The code of which sends an alert including mainly hostname, username and current sessions on the host
+The alert of which includes the hostname, username and current sessions on the host
 
 ## Set up instructions
 
 Just define in the script the three required variables:
-	* tgdst - Telegram destination chat ID
-	* tgtoken - Telegram bot token
-	* triggerFile - The file in which to embed the payload
+
+* tgdst - Telegram destination chat ID
+* tgtoken - Telegram bot token
+* triggerFile - The file in which to embed the payload
 
 
 ## Considerations
@@ -19,6 +20,7 @@ Just define in the script the three required variables:
 ### Trigger File
 
 The trigger file variable can be set up to any system file which gets executed in new shell sessions, the more wider its coverage the more effective the sIDS, some examples are:
+
 * ~/.bashrc
 * ~/.zshrc
 * ~/.profile
